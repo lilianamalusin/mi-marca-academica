@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tu Marca Académica: Ética, Conocimiento y Diseño</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f7fa;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Encabezado con degradado */
+header {
+    background: linear-gradient(135deg, #4a90e2, #50e3c2);
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+    animation: slideDown 1s ease-out;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+}
+
+/* Navegación */
+nav {
+    background: #333;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: linear-gradient(135deg, #50e3c2, #4a90e2);
+    transform: scale(1.05);
+}
+
+/* Secciones */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    display: none;
+    animation: fadeIn 0.8s ease-in;
+}
+
+section.active {
+    display: block;
+}
+
+h2 {
+    color: #4a90e2;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h2 i {
+    color: #50e3c2;
+}
+
+.video-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+iframe {
+    width: 100%;
+    height: 400px;
+    border: 2px solid #4a90e2;
+    border-radius: 8px;
+}
+
+/* Lista buenas prácticas */
+ul.good-practices {
+    list-style-type: square;
+    padding-left: 25px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes slideDown {
+    from {opacity:0; transform: translateY(-50px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media(max-width:600px){
+    nav ul {flex-direction: column;}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1><i class="fas fa-user-graduate"></i> Tu Marca Académica: Ética, Conocimiento y Diseño</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#" data-tab="inicio"><i class="fas fa-home"></i> Inicio</a></li>
+        <li><a href="#" data-tab="experiencia"><i class="fas fa-lightbulb"></i> Mi Experiencia</a></li>
+        <li><a href="#" data-tab="practicas"><i class="fas fa-check-circle"></i> Buenas Prácticas</a></li>
+        <li><a href="#" data-tab="apa"><i class="fas fa-book"></i> Guía APA</a></li>
+        <li><a href="#" data-tab="referencias"><i class="fas fa-list"></i> Referencias</a></li>
+    </ul>
+</nav>
+
+<main>
+    <!-- Inicio -->
+    <section id="inicio" class="active">
+        <h2><i class="fas fa-university"></i> ¿Qué es la Integridad Académica?</h2>
+        <p>La integridad académica es el compromiso con la honestidad, responsabilidad y ética en todas las actividades educativas. Implica no solo evitar el plagio, sino también contribuir con respeto y transparencia al aprendizaje propio y ajeno.</p>
+        <h3>Lema personal:</h3>
+        <p><em>"El conocimiento verdadero nace de la honestidad y el esfuerzo constante."</em></p>
+        <img src="integridad-academica.jpg" alt="Infografía sobre Integridad Académica" style="max-width:100%;height:auto;margin-top:10px;">
+    </section>
+
+    <!-- Mi experiencia personal -->
+    <section id="experiencia">
+        <h2><i class="fas fa-lightbulb"></i> Mi Experiencia Personal</h2>
+        <p>Enfrenté un dilema ético al decidir entre copiar parte de un trabajo para cumplir un plazo o realizarlo con esfuerzo propio. Elegí actuar con integridad, lo que fortaleció mi aprendizaje y confianza personal.</p>
+        <div class="video-container">
+            <!-- Video Mi experiencia -->
+            <iframe src="https://drive.google.com/file/d/1t2wEHYKR9LPfGkADd9fCOZDuK_PbNsTQ/preview" allow="autoplay" allowfullscreen></iframe>
+        </div>
+        <p>Esta experiencia me enseñó que la ética no es solo cumplir reglas, sino tomar decisiones que reflejan nuestros valores y nos hacen crecer como estudiantes y personas.</p>
+    </section>
+
+    <!-- Buenas prácticas -->
+    <section id="practicas">
+        <h2><i class="fas fa-check-circle"></i> Buenas Prácticas de Integridad Académica</h2>
+        <ul class="good-practices">
+            <li>Citar correctamente todas las fuentes utilizadas.</li>
+            <li>Evitar el plagio en cualquier tipo de trabajo académico.</li>
+            <li>Colaborar con honestidad en trabajos grupales.</li>
+            <li>Verificar la veracidad de la información antes de compartirla.</li>
+            <li>Documentar adecuadamente todos los datos y experimentos.</li>
+        </ul>
+        <h3>Eslogan visual:</h3>
+        <p><em>"Pequeñas acciones éticas crean grandes aprendizajes."</em></p>
+    </section>
+
+    <!-- Guía APA -->
+    <section id="apa">
+        <h2><i class="fas fa-book"></i> Mi Guía APA y Confiabilidad Académica</h2>
+        <h3>¿Qué es una fuente confiable?</h3>
+        <p>Son fuentes provenientes de instituciones académicas, libros revisados por expertos, artículos científicos o sitios gubernamentales.</p>
+
+        <h3>Tipos de fuentes</h3>
+        <ul>
+            <li>Primarias: documentos originales y resultados de investigaciones propias.</li>
+            <li>Secundarias: análisis o resúmenes de investigaciones previas.</li>
+            <li>Terciarias: compilaciones de información como enciclopedias.</li>
+        </ul>
+
+        <h3>Ejemplos de citación en APA 7</h3>
+        <p>Libro: Autor, A. A. (Año). <em>Título del libro</em>. Editorial.</p>
+        <p>Artículo web: Autor, A. A. (Año). Título del artículo. <em>Nombre del sitio</em>. URL</p>
+
+        <h3>Video explicativo</h3>
+        <div class="video-container">
+            <!-- Video Guía APA -->
+            <iframe src="https://drive.google.com/file/d/1_-7OUKbWlzFQwHnL0XPD9nYYNVdFAmBW/preview" allow="autoplay" allowfullscreen></iframe>
+        </div>
+
+        <h3>Recursos útiles</h3>
+        <ul>
+            <li><a href="https://www.zotero.org/" target="_blank">Zotero</a></li>
+            <li><a href="https://normas-apa.org/" target="_blank">Guía APA 7</a></li>
+        </ul>
+    </section>
+
+    <!-- Referencias -->
+    <section id="referencias">
+        <h2><i class="fas fa-list"></i> Referencias</h2>
+        <ol>
+            <li>American Psychological Association. (2020). <i>Publication manual of the American Psychological Association (7th ed.)</i>. Washington, DC: APA.</li>
+            <li>Pecorari, D. (2018). <i>Academic writing and plagiarism: A linguistic analysis</i>. Bloomsbury Academic.</li>
+            <li>Universidad Nacional Autónoma de México. (2022). <i>Guía de normas APA</i>. UNAM.</li>
+        </ol>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Tu Marca Académica</p>
+</footer>
+
+<script>
+// Navegación entre secciones
+const tabs = document.querySelectorAll('nav a');
+const sections = document.querySelectorAll('main section');
+
+tabs.forEach(tab => {
+    tab.addEventListener('click', e => {
+        e.preventDefault();
+        const target = tab.getAttribute('data-tab');
+        sections.forEach(sec => sec.classList.remove('active'));
+        document.getElementById(target).classList.add('active');
+    });
+});
+</script>
+
+</body>
+</html>
